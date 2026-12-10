@@ -1,32 +1,54 @@
 {
   "homepage": {
     "id": 1,
-    "name": "Benmadi Imed Eddine",
-    "title": "Data Engineer",
-    "bio": "<p>I am a Software Engineer with experience across full-stack development, data engineering, and cloud-based systems. I build scalable web applications, design data pipelines, and develop AI-driven solutions, focusing on performance, reliability, and production readiness.</p><p>Currently pursuing a Master’s in Data Science at Eötvös Loránd University, I bridge software engineering with machine learning and modern DevOps practices to deliver intelligent, end-to-end systems. I thrive in environments where backend architecture, data infrastructure, and automation intersect.</p><p>I offer end-to-end software engineering services, including full-stack web development, data engineering, machine learning integration, and cloud deployment. I build scalable applications, design efficient data pipelines, develop AI-driven solutions, and deploy production-ready systems using modern DevOps practices. My focus is on delivering robust, high-performance solutions that combine solid software architecture with data intelligence.</p>",
-    "bio2": "<p><strong>Let's chat and see how we can create something awesome together!</strong></p>",
+    "name": "Imed Benmadi",
+    "title": "Application Developer · Backend & Data Engineering",
+    "bio": "<p>I'm an Application Developer at Diamond Diagnostics in Budapest. I work on a production ERP that manufacturing, purchasing, inventory and finance teams use every day, mostly on backend logic, MongoDB data work and integrations with outside services.</p><p>I'm also finishing an MSc in Data Science at ELTE (June 2027). My thesis is on predictive task offloading for vehicles across IoT, fog and cloud. Where I'm heading is backend and data engineering: system design, distributed systems and streaming pipelines.</p><p>I'm happy to pick up whatever a problem needs, whether that's a new language, a cloud service or a part of the stack I haven't touched yet.</p>",
+    "bio2": "<p><strong>Open to backend, data engineering and software engineering roles.</strong> Email is the quickest way to reach me.</p>",
     "email": "benmadi.imed@gmail.com",
     "github_url": "https://github.com/imadbenmadi",
-    "linkedin_url": "https://www.linkedin.com/in/imad-benmadi-4b5a72236/",
+    "linkedin_url": "https://www.linkedin.com/in/imed-eddine-b-4b5a72236/",
     "instagram_url": "https://www.instagram.com/imed.benmadi/",
     "profile_image_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772640573011-imad.jpg",
-    "cv_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/cv/1772640149622-research_cv.pdf",
+    "cv_url": "https://github.com/imadbenmadi/CV/releases/latest/download/Imed_Benmadi_CV.pdf",
     "updated_at": "2026-03-04T16:10:29.990Z"
   },
   "projects": [
     {
-      "id": 1,
-      "title": "FLEAD: Federated Learning for IoT Anomaly Detection ",
-      "slug": "FLEAD",
-      "description": "<p><strong>FLEAD: Federated Learning for IoT Anomaly Detection </strong></p><p>using <span style=\"color: rgb(17, 24, 39);\">Kafka, Flink, Spark</span></p><ul><li>Built a federated learning setup for anomaly detection across distributed IoT devices.</li><li>Implemented real-time streaming pipelines and batch evaluation workflows.</li><li>Analyzed model behavior under heterogeneous and non-IID data settings.&nbsp;</li></ul>",
+      "id": 5,
+      "title": "PCNME: Predictive Task Offloading for Vehicular IoT–Fog–Cloud Systems",
+      "slug": "fog-cloud-iot-architecture",
+      "description": "<p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong>Research Context:</strong> This is an ongoing thesis research project focused on the problem of task offloading in IoT–Fog–Cloud computing architectures, where devices must decide whether to process tasks locally or offload them to fog or cloud nodes. The core challenge is simultaneously minimizing energy consumption and execution delay while satisfying hard constraints such as task deadlines, memory limits, and node capacity. The work begins by rigorously formulating this as a constrained multi-objective optimization problem with well-defined variables, objectives, feasibility rules, and benchmark scenario specifications.</p><p><strong>Paragraph 2 — Methodology:</strong> The proposed solution involves implementing a baseline NSGA-II evolutionary solver, then enhancing it with a hybrid operator — either a Differential Evolution-based crossover or a local refinement module — to improve Pareto-front quality, convergence stability, and solution diversity. Ablation studies will be conducted to isolate the contribution of each component, and a practical selection rule will be defined for choosing operating points on the Pareto front. The final phase involves a reproducible experimental suite benchmarking the proposed approach against standard baselines across varying loads and system configurations, supported by statistically rigorous comparative analysis.</p><p><br></p><p><br></p><p><strong>Full project Desciption and Requiremnts :</strong></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 1 — Formulate the optimization problem</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Build a constrained multi-objective model for offloading decisions that </span><span style=\"color: rgb(0, 0, 0); background-color: rgb(234, 238, 255);\">minimizes</span><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> energy and delay under deadline and resource limits.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Mathematical formulation (variables, objectives, constraints).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Feasibility handling rules (deadline/memory/capacity, one-choice-per-task).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Defined evaluation metrics and benchmark scenario specifications.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 2 — Develop the optimization solver</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Implement a baseline multi-objective optimizer (e.g., NSGA-II) and a hybrid enhancement (e.g., DE-based operator or local refinement) to improve search quality and stability.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Implemented solver(s): baseline + improved variant, with documented settings.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Ablation results showing the contribution of the enhancement module.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Pareto-front generation and a practical selection rule for operating points.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 3 — Validate performance and robustness</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Benchmark the proposed solver against standard baselines across different loads and system settings with statistically supported analysis.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Reproducible experimental suite (scenarios, seeds, parameter settings).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Result artifacts: Pareto fronts, energy–delay curves, convergence/runtime, feasibility rate.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Comparative analysis and final conclusions (including limitations and reproducibility notes).&nbsp;</span></li></ul><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">References: </span></p><p><a href=\"https://link.springer.com/article/10.1007/s12652-021-03388-2\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(70, 120, 134); background-color: transparent;\">https://link.springer.com/article/10.1007/s12652-021-03388-2</a><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> </span></p>",
       "year": "2026",
       "tech_stack": [
-        "kafka",
+        "Python",
+        "NSGA-II",
+        "Deep Q-Learning"
+      ],
+      "live_url": "",
+      "github_url": "",
+      "thumbnail_url": "",
+      "images": [],
+      "category": "main",
+      "created_at": "2026-03-13T07:47:41.798Z",
+      "updated_at": "2026-03-13T07:49:19.753Z",
+      "sort_order": 0
+    },
+    {
+      "id": 1,
+      "title": "FLEAD: Federated Learning for IoT Anomaly Detection",
+      "slug": "FLEAD",
+      "description": "<p>An end-to-end streaming system for anomaly detection on IoT devices, where models train on each device and only weights are shared.</p><ul><li>Kafka ingests device telemetry.</li><li>Flink trains a model per device in real time.</li><li>Spark aggregates the device models with FedAvg into a global model.</li><li>TimescaleDB stores metrics, and Grafana dashboards monitor devices and model quality.</li></ul>",
+      "year": "2025",
+      "tech_stack": [
+        "Kafka",
         "Flink",
         "Spark",
+        "PyTorch",
+        "TimescaleDB",
         "Grafana"
       ],
-      "live_url": "https://www.linkedin.com/feed/update/urn:li:activity:7413790519727652864/",
+      "live_url": "https://www.linkedin.com/posts/imed-eddine-b-4b5a72236_good-morning-yall-wanted-to-share-a-activity-7413790519727652864-i-ak",
       "github_url": "https://github.com/suu00k1459/OST",
       "thumbnail_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772765954530-project_architecture.png",
       "images": [
@@ -38,16 +60,63 @@
       "category": "main",
       "created_at": "2026-03-04T05:58:35.097Z",
       "updated_at": "2026-03-06T03:56:32.589Z",
-      "sort_order": 0
+      "sort_order": 1
+    },
+    {
+      "id": 6,
+      "title": "AlgBlogs: Blog Platform with Infrastructure as Code",
+      "slug": "algblogs",
+      "description": "<ul><li>Provisioned the AWS infrastructure (EC2, ECR, S3, CloudWatch) with Terraform.</li><li>Set up GitHub Actions CI/CD with keyless OIDC deployment, so no long-lived AWS keys are stored anywhere.</li><li>Shared multi-developer workflow for the team working on the platform.</li></ul>",
+      "year": "2026",
+      "tech_stack": [
+        "Next.js",
+        "Terraform",
+        "AWS",
+        "GitHub Actions"
+      ],
+      "live_url": "",
+      "github_url": "https://github.com/imadbenmadi/AlgBlogs",
+      "thumbnail_url": "",
+      "images": [],
+      "category": "main",
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "updated_at": "2026-12-10T14:03:54.645Z",
+      "sort_order": 2
+    },
+    {
+      "id": 4,
+      "title": "healthpathGlobal: Study-Abroad Agency ERP",
+      "slug": "docgo",
+      "description": "<p><strong>Overview:</strong> This project is a fully functional e-learning platform built with React and Node.js, designed to support online education through a structured course and program management system. The platform handles the complete user journey — from browsing and enrolling in courses to submitting payments and receiving admin approval — while also supporting scholarship, internship, fellowship, and grant programs. It includes a rich text editor, FAQ system, review and rating system, and a real-time messaging interface between users and administrators.</p><p><br></p><p><strong>Technical &amp; Admin:</strong> On the technical side, the platform integrates Bunny Media CDN for video and PDF hosting, a coupon and discount system, and QR code generation utilities. The admin dashboard provides full control over user management, content moderation, payment processing, and dynamic landing page configuration. It also features a comprehensive analytics module tracking visits, revenue, user growth, and search behavior, enabling data-driven decisions. The system was built with scalability and professionalism in mind, with server-side error logging and a clean separation between user-facing and administrative interfaces.</p>",
+      "year": "2024",
+      "tech_stack": [
+        "React",
+        "Node.js",
+        "MySQL"
+      ],
+      "live_url": "https://healthpathglobal.com",
+      "github_url": "",
+      "thumbnail_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1773387830966-Screenshot%202026-03-13%20084221.png",
+      "images": [
+        "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1773387840009-Screenshot%202026-03-13%20084252.png"
+      ],
+      "category": "main",
+      "created_at": "2026-03-13T07:44:36.712Z",
+      "updated_at": "2026-03-13T07:48:48.612Z",
+      "sort_order": 3
     },
     {
       "id": 3,
-      "title": "Skate Consult Platform",
+      "title": "Skate: Consulting-Firm ERP",
       "slug": "website",
-      "description": "<p><span style=\"color: rgba(0, 0, 0, 0.9);\">I've had the opportunity to develop a full-stack website for Skate Consult company , and we are pleased to announce the compilation of the first version of the platform. </span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">Check out the live preview: https://skate.dz</span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Frontend: Built with React and Tailwind CSS for a modern, responsive, and user-friendly interface. </span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Backend: Developed using Node.js and Express, ensuring robust and scalable server-side operations. </span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Database: Utilized MongoDB for efficient and flexible data storage. </span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Authentication: Implemented JWT authentication to secure user data and interactions.</span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Multi-Language Support: The platform supports both Arabic and English, enhancing accessibility for a diverse user base.</span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">🔹 Dashboard: Designed and developed a comprehensive dashboard enabling streamlined access to website content and efficient user management.</span></p><p><span style=\"color: rgba(0, 0, 0, 0.9);\">The result is a secure, user-friendly platform that meets Skate Company's needs. I'm proud of the results we've achieved and grateful for the opportunity to work with Fouzia BENMADI.</span></p>",
-      "year": "2025",
-      "tech_stack": [],
-      "live_url": "https://www.linkedin.com/feed/update/urn:li:activity:7210696456276451328/",
+      "description": "<p>Built at Disol: an internal ERP plus a trilingual client website for a consulting and training firm. Still in production.</p><ul><li>Tracks clients, contracts and training sessions in one place.</li><li>Public site in three languages for the firm's clients.</li></ul>",
+      "year": "2024",
+      "tech_stack": [
+        "Angular",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "live_url": "https://skate.dz/",
       "github_url": "",
       "thumbnail_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772769803495-skate1.PNG",
       "images": [
@@ -57,101 +126,74 @@
       "category": "main",
       "created_at": "2026-03-06T04:03:27.499Z",
       "updated_at": "2026-03-06T04:09:28.581Z",
-      "sort_order": 1
-    },
-    {
-      "id": 4,
-      "title": "Elearning / Scholarships managment system ",
-      "slug": "docgo",
-      "description": "<p><strong>Overview:</strong> This project is a fully functional e-learning platform built with React and Node.js, designed to support online education through a structured course and program management system. The platform handles the complete user journey — from browsing and enrolling in courses to submitting payments and receiving admin approval — while also supporting scholarship, internship, fellowship, and grant programs. It includes a rich text editor, FAQ system, review and rating system, and a real-time messaging interface between users and administrators.</p><p><br></p><p><strong>Technical &amp; Admin:</strong> On the technical side, the platform integrates Bunny Media CDN for video and PDF hosting, a coupon and discount system, and QR code generation utilities. The admin dashboard provides full control over user management, content moderation, payment processing, and dynamic landing page configuration. It also features a comprehensive analytics module tracking visits, revenue, user growth, and search behavior, enabling data-driven decisions. The system was built with scalability and professionalism in mind, with server-side error logging and a clean separation between user-facing and administrative interfaces.</p>",
-      "year": "2026",
-      "tech_stack": [
-        "Reactjs",
-        "Nodejs",
-        "Media Straming Management"
-      ],
-      "live_url": "https://healthpathglobal.com/",
-      "github_url": "https://github.com/imadbenmadi/DocGo_Server",
-      "thumbnail_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1773387830966-Screenshot%202026-03-13%20084221.png",
-      "images": [
-        "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1773387840009-Screenshot%202026-03-13%20084252.png"
-      ],
-      "category": "main",
-      "created_at": "2026-03-13T07:44:36.712Z",
-      "updated_at": "2026-03-13T07:48:48.612Z",
-      "sort_order": 2
-    },
-    {
-      "id": 5,
-      "title": "﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework ",
-      "slug": "fog-cloud-iot-architecture",
-      "description": "<p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong>Research Context:</strong> This is an ongoing thesis research project focused on the problem of task offloading in IoT–Fog–Cloud computing architectures, where devices must decide whether to process tasks locally or offload them to fog or cloud nodes. The core challenge is simultaneously minimizing energy consumption and execution delay while satisfying hard constraints such as task deadlines, memory limits, and node capacity. The work begins by rigorously formulating this as a constrained multi-objective optimization problem with well-defined variables, objectives, feasibility rules, and benchmark scenario specifications.</p><p><strong>Paragraph 2 — Methodology:</strong> The proposed solution involves implementing a baseline NSGA-II evolutionary solver, then enhancing it with a hybrid operator — either a Differential Evolution-based crossover or a local refinement module — to improve Pareto-front quality, convergence stability, and solution diversity. Ablation studies will be conducted to isolate the contribution of each component, and a practical selection rule will be defined for choosing operating points on the Pareto front. The final phase involves a reproducible experimental suite benchmarking the proposed approach against standard baselines across varying loads and system configurations, supported by statistically rigorous comparative analysis.</p><p><br></p><p><br></p><p><strong>Full project Desciption and Requiremnts :</strong></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 1 — Formulate the optimization problem</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Build a constrained multi-objective model for offloading decisions that </span><span style=\"color: rgb(0, 0, 0); background-color: rgb(234, 238, 255);\">minimizes</span><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> energy and delay under deadline and resource limits.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Mathematical formulation (variables, objectives, constraints).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Feasibility handling rules (deadline/memory/capacity, one-choice-per-task).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Defined evaluation metrics and benchmark scenario specifications.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 2 — Develop the optimization solver</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Implement a baseline multi-objective optimizer (e.g., NSGA-II) and a hybrid enhancement (e.g., DE-based operator or local refinement) to improve search quality and stability.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Implemented solver(s): baseline + improved variant, with documented settings.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Ablation results showing the contribution of the enhancement module.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Pareto-front generation and a practical selection rule for operating points.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 3 — Validate performance and robustness</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Benchmark the proposed solver against standard baselines across different loads and system settings with statistically supported analysis.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Reproducible experimental suite (scenarios, seeds, parameter settings).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Result artifacts: Pareto fronts, energy–delay curves, convergence/runtime, feasibility rate.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Comparative analysis and final conclusions (including limitations and reproducibility notes).&nbsp;</span></li></ul><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">References: </span></p><p><a href=\"https://link.springer.com/article/10.1007/s12652-021-03388-2\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(70, 120, 134); background-color: transparent;\">https://link.springer.com/article/10.1007/s12652-021-03388-2</a><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> </span></p>",
-      "year": "2026",
-      "tech_stack": [],
-      "live_url": "",
-      "github_url": "",
-      "thumbnail_url": "",
-      "images": [],
-      "category": "main",
-      "created_at": "2026-03-13T07:47:41.798Z",
-      "updated_at": "2026-03-13T07:49:19.753Z",
-      "sort_order": 3
+      "sort_order": 4
     }
   ],
   "experiences": [
     {
-      "id": 1,
-      "company": "TechMahindra",
-      "role": "Data Annotator",
-      "description": "<p><strong>Tech Mahindra ( Gemini in Assistant / Percent of Query understanding Projects - Google) </strong></p><ul><li>Annotated AI assistant responses for Google ”Gemini in Assistant” and ”Percent of Query Understanding” projects.</li><li>Applied quality guidelines to ensure high-standard evaluation of Assistant responses used to improve models.</li><li>Collaborated with cross-functional teams to provide feedback on AI behavior and performance.</li></ul>",
-      "start_date": "Aug 2025",
-      "end_date": "Mar 2026",
-      "location": "budapest, Hungary",
-      "created_at": "2026-03-04T06:14:51.346Z",
+      "id": 4,
+      "company": "Diamond Diagnostics",
+      "role": "Application Developer",
+      "description": "<ul><li>Built an AI-assisted OCR feature in the employee dashboard that splits large scanned-PDF batches into documents, classifies each by content and uploads it to the right record, replacing manual sorting.</li><li>Built a shipping-carrier integration: tracking links, rate loading, incoterm rules and address validation.</li><li>Planned and ran production MongoDB migrations, e.g. converting free-text user names on manufacturing orders into proper document references, with an audit export.</li><li>Traced and fixed data-integrity bugs with aggregation pipelines and cleanup scripts, such as invoice emails attaching outdated PDFs and fee logic that differed between the online store and the ERP.</li><li>Deliver reports, data exports and features for business teams (Angular, Node.js/TypeScript, MongoDB).</li></ul>",
+      "start_date": "Apr 2026",
+      "end_date": null,
+      "location": "Budapest, Hungary",
+      "created_at": "2026-12-10T14:03:54.645Z",
       "sort_order": 0
     },
     {
-      "id": 2,
-      "company": "Enageo",
-      "role": "IT intern",
-      "description": "<p><strong>Technical Intern – IT &amp; Development in ENAGEO (National Enterprise of Geophysics) </strong></p><ul><li>Built a software to process daily reports and visualize ENAGEO trucks’ movement and productivity , it helped tracking the machines and do a data driven decisions to improve productivity </li><li>Gained hands-on insight by closely observing internal development workflows, application structures, and the technologies utilized across various platforms </li><li>Worked with IT infrastructure on network architecture and system administration</li></ul>",
-      "start_date": "Juin 2022",
-      "end_date": "Sep 2022",
-      "location": "Hassi Messaoud , Algeria",
-      "created_at": "2026-03-04T06:15:16.924Z",
+      "id": 1,
+      "company": "Tech Mahindra",
+      "role": "Data Annotator, Google Gemini Projects",
+      "description": "<p><strong>Tech Mahindra ( Gemini in Assistant / Percent of Query understanding Projects - Google) </strong></p><ul><li>Annotated AI assistant responses for Google ”Gemini in Assistant” and ”Percent of Query Understanding” projects.</li><li>Applied quality guidelines to ensure high-standard evaluation of Assistant responses used to improve models.</li><li>Collaborated with cross-functional teams to provide feedback on AI behavior and performance.</li></ul>",
+      "start_date": "Aug 2025",
+      "end_date": "Mar 2026",
+      "location": "Budapest, Hungary",
+      "created_at": "2026-03-04T06:14:51.346Z",
       "sort_order": 1
     },
     {
       "id": 3,
-      "company": "Disol Agency",
-      "role": "Starup Founder",
+      "company": "Disol, Digital Solutions Agency",
+      "role": "Co-Founder",
       "description": "<p>Disol - Digital Solutions Agency </p><p>Co-Founder &amp; Lead Developer </p><ul><li>Co-founded and operated a digital solutions agency specializing in custom web development and digital platforms </li><li>Led end-to-end development of multiple client projects from requirements gathering to deployment </li><li>Managed client relationships, project scoping, timelines, and technical delivery</li><li>Developed and delivered 4 major platforms</li></ul><p><br></p><p><strong>Key Projects Delivered: </strong></p><ul><li>FlexEdu - Education Platofrom , Full Functioning Course Management System (Enrollment, Streaming Content , Load Balancing , Users Engagements ...) </li><li>Dzidcom - Freelancer-client marketplace with project management, real-time notifications, and secure transactions. </li><li>Skate - Multi-language (Arabic/English) corporate platform for Skate Consult Company , and internal Management System </li><li>DocGo - Scholarships and educational programs management system with application tracking and administration , Communication , Streaming Educational Content .</li></ul>",
-      "start_date": "May 2024",
-      "end_date": "Aug 2025",
-      "location": "Ourgla , Algeria",
+      "start_date": "Jan 2023",
+      "end_date": "Sep 2024",
+      "location": "Ouargla, Algeria",
       "created_at": "2026-03-06T00:25:15.892Z",
       "sort_order": 2
+    },
+    {
+      "id": 2,
+      "company": "ENAGEO (National Enterprise of Geophysics)",
+      "role": "Technical Intern, IT & Development",
+      "description": "<p><strong>Technical Intern – IT &amp; Development in ENAGEO (National Enterprise of Geophysics) </strong></p><ul><li>Built a software to process daily reports and visualize ENAGEO trucks’ movement and productivity , it helped tracking the machines and do a data driven decisions to improve productivity </li><li>Gained hands-on insight by closely observing internal development workflows, application structures, and the technologies utilized across various platforms </li><li>Worked with IT infrastructure on network architecture and system administration</li></ul>",
+      "start_date": "Jun 2022",
+      "end_date": "Aug 2022",
+      "location": "Hassi Messaoud, Algeria",
+      "created_at": "2026-03-04T06:15:16.924Z",
+      "sort_order": 3
     }
   ],
   "education": [
     {
       "id": 1,
-      "institution": "Eötvös loránd university",
-      "degree": "Master Degree",
+      "institution": "Eötvös Loránd University (ELTE)",
+      "degree": "MSc",
       "field": "Data Science",
-      "start_date": "September 2024",
-      "end_date": "Jully 2027",
-      "description": "",
+      "start_date": "Sep 2024",
+      "end_date": "Jun 2027 (expected)",
+      "description": "<p>Budapest, Hungary</p>",
       "created_at": "2026-03-04T06:18:09.966Z"
     },
     {
       "id": 2,
-      "institution": "Kasdi Merbah Univesity",
-      "degree": "Bachelor Degree",
+      "institution": "Kasdi Merbah University",
+      "degree": "BSc",
       "field": "Computer Science",
-      "start_date": "September 2021",
-      "end_date": "June 2024",
-      "description": "",
+      "start_date": "Sep 2021",
+      "end_date": "Jun 2024",
+      "description": "<p>Ouargla, Algeria</p>",
       "created_at": "2026-03-04T16:17:23.310Z"
     }
   ],
@@ -199,7 +241,7 @@
       "icon_url": null,
       "sort_order": 0,
       "created_at": "2026-03-06T02:10:36.257Z",
-      "icon_name": null
+      "icon_name": "SiApacheflink"
     },
     {
       "id": 1,
@@ -221,12 +263,21 @@
     },
     {
       "id": 4,
-      "name": "MySql",
+      "name": "MySQL",
       "category": "databases",
       "icon_url": null,
       "sort_order": 0,
       "created_at": "2026-03-06T00:08:09.484Z",
       "icon_name": "SiMysql"
+    },
+    {
+      "id": 50,
+      "name": "PyTorch",
+      "category": "ml",
+      "icon_url": null,
+      "sort_order": 0,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiPytorch"
     },
     {
       "id": 30,
@@ -337,6 +388,15 @@
       "icon_name": "SiGooglecloud"
     },
     {
+      "id": 52,
+      "name": "GitHub Actions",
+      "category": "devops",
+      "icon_url": null,
+      "sort_order": 2,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiGithubactions"
+    },
+    {
       "id": 22,
       "name": "Redis",
       "category": "databases",
@@ -357,7 +417,7 @@
     {
       "id": 25,
       "name": "Terraform",
-      "category": "data",
+      "category": "devops",
       "icon_url": null,
       "sort_order": 2,
       "created_at": "2026-03-06T01:39:28.774Z",
@@ -391,6 +451,15 @@
       "icon_name": null
     },
     {
+      "id": 53,
+      "name": "Git",
+      "category": "devops",
+      "icon_url": null,
+      "sort_order": 3,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiGit"
+    },
+    {
       "id": 42,
       "name": "Java",
       "category": "languages",
@@ -398,6 +467,15 @@
       "sort_order": 3,
       "created_at": "2026-03-06T01:48:35.250Z",
       "icon_name": null
+    },
+    {
+      "id": 46,
+      "name": "C/C++",
+      "category": "languages",
+      "icon_url": null,
+      "sort_order": 4,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiCplusplus"
     },
     {
       "id": 7,
@@ -418,6 +496,15 @@
       "icon_name": "SiHtml5"
     },
     {
+      "id": 49,
+      "name": "Spark",
+      "category": "data",
+      "icon_url": null,
+      "sort_order": 4,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiApachespark"
+    },
+    {
       "id": 26,
       "name": "CSS3",
       "category": "frontend",
@@ -436,6 +523,24 @@
       "icon_name": "SiFastapi"
     },
     {
+      "id": 47,
+      "name": "SQL",
+      "category": "languages",
+      "icon_url": null,
+      "sort_order": 5,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiPostgresql"
+    },
+    {
+      "id": 51,
+      "name": "Angular",
+      "category": "frontend",
+      "icon_url": null,
+      "sort_order": 6,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": "SiAngular"
+    },
+    {
       "id": 9,
       "name": "Flask",
       "category": "backend",
@@ -452,6 +557,15 @@
       "sort_order": 7,
       "created_at": "2026-03-06T01:39:28.774Z",
       "icon_name": "SiNestjs"
+    },
+    {
+      "id": 48,
+      "name": "REST APIs",
+      "category": "backend",
+      "icon_url": null,
+      "sort_order": 8,
+      "created_at": "2026-12-10T14:03:54.645Z",
+      "icon_name": null
     }
   ],
   "certificates": [
