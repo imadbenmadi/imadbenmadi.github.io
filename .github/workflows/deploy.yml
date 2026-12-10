@@ -58,11 +58,22 @@ jobs:
 
       - name: Commit snapshot if it changed
         if: github.ref == 'refs/heads/main'
+        # A backup copy only: never block the deploy if this push fails.
+        continue-on-error: true
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/snapshot.json "$RUNNER_TEMP/snapshot.json"
+          git fetch -q origin main
+          git reset -q --hard origin/main
+          cp "$RUNNER_TEMP/snapshot.json" data/snapshot.json
           git add data/snapshot.json
-          git diff --cached --quiet || git commit -m "Update content snapshot" && git push
+          if git diff --cached --quiet; then
+            echo "Snapshot unchanged"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -m "Update content snapshot"
+            git push -q origin HEAD:main
+          fi
 
       - name: Build static site
         working-directory: portfolio
