@@ -1,0 +1,88 @@
+# Builds the static copy of the portfolio and deploys it to
+# https://imadbenmadi.github.io
+#
+#   1. Pull current content from the live site (Vercel + Postgres).
+#   2. If that works, save it to data/snapshot.json and commit it, so this repo
+#      always holds a recent copy. If Vercel is down, the last copy is used.
+#   3. Build imadbenmadi/Portfolio as static HTML from that snapshot.
+name: Deploy to GitHub Pages
+
+on:
+  schedule:
+    - cron: '17 */6 * * *' # every 6 hours, picks up dashboard edits
+  push:
+    branches: [main]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [portfolio-updated]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      EXPORT_URL: https://imadbenmadi.vercel.app/api/export
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: imadbenmadi/Portfolio
+          path: portfolio
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: portfolio/package-lock.json
+
+      - name: Refresh snapshot from the live site
+        run: |
+          if curl -fsSL --retry 3 --max-time 30 "$EXPORT_URL" -o fresh.json \
+            && node -e "const d=require('./fresh.json'); if(!d.homepage||!Array.isArray(d.projects)) process.exit(1)"; then
+            node -e "const d=require('./fresh.json'); delete d.exported_at; require('fs').writeFileSync('data/snapshot.json', JSON.stringify(d,null,2)+'\n')"
+            echo "Snapshot refreshed from $EXPORT_URL"
+          else
+            echo "::warning::Could not fetch $EXPORT_URL, building from the committed snapshot"
+          fi
+          rm -f fresh.json
+
+      - name: Commit snapshot if it changed
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json
+          git diff --cached --quiet || git commit -m "Update content snapshot" && git push
+
+      - name: Build static site
+        working-directory: portfolio
+        env:
+          PORTFOLIO_SNAPSHOT_FILE: ${{ github.workspace }}/data/snapshot.json
+        run: |
+          npm ci
+          npm run build:static
+          touch out/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: portfolio/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
