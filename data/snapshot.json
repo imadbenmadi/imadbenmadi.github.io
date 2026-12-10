@@ -18,21 +18,38 @@
       "id": 5,
       "title": "PCNME: Predictive Task Offloading for Vehicular IoT–Fog–Cloud Systems",
       "slug": "fog-cloud-iot-architecture",
-      "description": "<p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong>Research Context:</strong> This is an ongoing thesis research project focused on the problem of task offloading in IoT–Fog–Cloud computing architectures, where devices must decide whether to process tasks locally or offload them to fog or cloud nodes. The core challenge is simultaneously minimizing energy consumption and execution delay while satisfying hard constraints such as task deadlines, memory limits, and node capacity. The work begins by rigorously formulating this as a constrained multi-objective optimization problem with well-defined variables, objectives, feasibility rules, and benchmark scenario specifications.</p><p><strong>Paragraph 2 — Methodology:</strong> The proposed solution involves implementing a baseline NSGA-II evolutionary solver, then enhancing it with a hybrid operator — either a Differential Evolution-based crossover or a local refinement module — to improve Pareto-front quality, convergence stability, and solution diversity. Ablation studies will be conducted to isolate the contribution of each component, and a practical selection rule will be defined for choosing operating points on the Pareto front. The final phase involves a reproducible experimental suite benchmarking the proposed approach against standard baselines across varying loads and system configurations, supported by statistically rigorous comparative analysis.</p><p><br></p><p><br></p><p><strong>Full project Desciption and Requiremnts :</strong></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">﻿Optimization-Based Multi-Objective Task Offloading in IoT–Fog–Cloud Systems: An Energy–Delay Trade-off Framework</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 1 — Formulate the optimization problem</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Build a constrained multi-objective model for offloading decisions that </span><span style=\"color: rgb(0, 0, 0); background-color: rgb(234, 238, 255);\">minimizes</span><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> energy and delay under deadline and resource limits.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Mathematical formulation (variables, objectives, constraints).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Feasibility handling rules (deadline/memory/capacity, one-choice-per-task).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Defined evaluation metrics and benchmark scenario specifications.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 2 — Develop the optimization solver</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Implement a baseline multi-objective optimizer (e.g., NSGA-II) and a hybrid enhancement (e.g., DE-based operator or local refinement) to improve search quality and stability.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Implemented solver(s): baseline + improved variant, with documented settings.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Ablation results showing the contribution of the enhancement module.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Pareto-front generation and a practical selection rule for operating points.&nbsp;</span></li></ul><p><br></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Objective 3 — Validate performance and robustness</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Description (short):</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> Benchmark the proposed solver against standard baselines across different loads and system settings with statistically supported analysis.&nbsp;</span></p><p><strong style=\"color: rgb(0, 0, 0); background-color: transparent;\">Expected outputs:</strong><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><ul><li><span style=\"background-color: transparent;\">Reproducible experimental suite (scenarios, seeds, parameter settings).&nbsp;</span></li><li><span style=\"background-color: transparent;\">Result artifacts: Pareto fronts, energy–delay curves, convergence/runtime, feasibility rate.&nbsp;</span></li><li><span style=\"background-color: transparent;\">Comparative analysis and final conclusions (including limitations and reproducibility notes).&nbsp;</span></li></ul><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">&nbsp;</span></p><p><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">References: </span></p><p><a href=\"https://link.springer.com/article/10.1007/s12652-021-03388-2\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(70, 120, 134); background-color: transparent;\">https://link.springer.com/article/10.1007/s12652-021-03388-2</a><span style=\"color: rgb(0, 0, 0); background-color: transparent;\"> </span></p>",
+      "description": "<p><strong>My MSc thesis at ELTE (Faculty of Informatics).</strong> Predictive Cloud-Native Mobile Edge: where should a moving car's computing task run? On the fog node beside the road, on a neighbouring one, or in the cloud? PCNME decides this for every task as it arrives.</p><h3>The problem</h3><p>A connected car produces a steady stream of work: object detection on every camera frame, lane segmentation, plate reading. It can't run all of it, so it sends tasks away, and the time budget is tight. A 720p frame is about 76 kB and its detection result is useful for about 100 ms. A small YOLOv8 run takes 22.6 ms on a roadside GPU, but the cloud is 50–200 ms away. Fog nodes have only a few slots, their queues grow when many cars send at once, and the car keeps moving, so a task placed in the zone it is about to leave can finish after it has gone.</p><p>Optimisers like NSGA-II find very good placements but need minutes and must know the coming tasks. Reinforcement-learning agents decide in microseconds but start from random weights and miss thousands of deadlines while they learn.</p><h3>The idea: let the optimiser teach the agent before it goes live</h3><ol><li><strong>Offline</strong>, in a simulator, NSGA-II plans short windows of city traffic against two costs, time and energy. Every plan on each Pareto front is replayed and recorded as a demonstration.</li><li>The <strong>knee</strong> of each front gives the time/energy weight the agent uses in its reward, so the optimiser and the agent aim at the same trade-off.</li><li>A <strong>D3QN</strong> agent is pretrained on those demonstrations (Deep Q-learning from Demonstrations), then deployed in every fog zone, where it keeps learning from the tasks it closes.</li><li>In each zone a fixed rule, the <strong>TOF-Broker</strong>, sends tasks no fog node could finish in time straight to the cloud, and action masks remove options that can't work. The agent chooses among the rest using 48 inputs, including each option's queue, its energy and how soon the car will leave the zone.</li></ol><h3>Results</h3><p>Eight methods, six scenarios, 20 seeds each, on two maps: a city grid and a real traffic crop of central Luxembourg (LuST). Every method gets the same inputs, actions and training budget.</p><ul><li><strong>Under overload on the grid:</strong> PCNME delivers <strong>98.4 %</strong> of tasks on time at <strong>2.36 J</strong> per task, against 92.3 % / 2.81 J for a greedy earliest-finish rule and 86.3 % / 3.92 J for the best published DRL agent.</li><li><strong>Much smaller cold start:</strong> 89.8 % on time in its first training episode. The same network trained from scratch starts at 79.3 % and reaches only 87.2 % after one million decisions.</li><li><strong>Where it doesn't win:</strong> on real Luxembourg traffic at the morning peak it trails the same network pretrained on the greedy rule (49.4 % vs 53.7 %), and with half the fog nodes lacking a GPU the greedy rule is best. I report these in the paper too.</li></ul><h3>How it's built</h3><p>One Python code base runs two ways. <strong>Fast mode</strong> is a deterministic discrete-event simulator: the same seed gives a bit-identical run on Windows and Linux, which made 1,920 evaluation runs and the NSGA-II search possible. The <strong>testbed</strong> runs the same zone, car and cloud code in Docker containers with real MQTT and HTTP over links shaped with <code>tc netem</code>, to measure how far the simulation is from a running system. Training took about 36 hours on one desktop GPU.</p><h3>See it</h3><ul><li><a href=\"https://imadbenmadi.github.io/pcnme-history-viewer/\" target=\"_blank\" rel=\"noopener noreferrer\">Project website</a>: the story, results and paper.</li><li><a href=\"https://imadbenmadi.github.io/pcnme-history-viewer/viewer/#vfc/S3/pcnme/3000/fast/greedy\" target=\"_blank\" rel=\"noopener noreferrer\">Live replay viewer</a>: real runs replayed car by car and task by task, in the browser.</li><li><a href=\"https://doi.org/10.5281/zenodo.24500522\" target=\"_blank\" rel=\"noopener noreferrer\">Dataset on Zenodo</a> (CC BY 4.0), mirrored on <a href=\"https://www.kaggle.com/datasets/imedbenmadi/pcnme-dataset\" target=\"_blank\" rel=\"noopener noreferrer\">Kaggle</a>.</li></ul><p>Supervised by Ali Abosinnee.</p>",
       "year": "2026",
       "tech_stack": [
         "Python",
-        "NSGA-II",
-        "Deep Q-Learning"
+        "PyTorch",
+        "NSGA-II (pymoo)",
+        "D3QN / DQfD",
+        "SUMO",
+        "Docker",
+        "MQTT",
+        "Grafana"
       ],
-      "live_url": "",
+      "live_url": "https://imadbenmadi.github.io/pcnme-history-viewer/",
       "github_url": "",
-      "thumbnail_url": "",
-      "images": [],
+      "thumbnail_url": "/images/projects/pcnme/viewer-compare-s3.png",
+      "images": [
+        "/images/projects/pcnme/overview.png",
+        "/images/projects/pcnme/architecture.png",
+        "/images/projects/pcnme/knee.png",
+        "/images/projects/pcnme/results.png",
+        "/images/projects/pcnme/training.png",
+        "/images/projects/pcnme/viewer-compare-s3.png",
+        "/images/projects/pcnme/viewer-zone-panel.png",
+        "/images/projects/pcnme/viewer-lust-s3.png",
+        "/images/projects/pcnme/viewer-testbed-s2.png",
+        "/images/projects/pcnme/viewer-grid-s3.png"
+      ],
       "category": "main",
       "created_at": "2026-03-13T07:47:41.798Z",
-      "updated_at": "2026-03-13T07:49:19.753Z",
-      "sort_order": 0
+      "updated_at": "2026-12-10T15:26:25.336Z",
+      "sort_order": 0,
+      "video_url": "/videos/pcnme.mp4"
     },
     {
       "id": 1,
@@ -52,15 +69,15 @@
       "github_url": "https://github.com/suu00k1459/OST",
       "thumbnail_url": "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772765954530-project_architecture.png",
       "images": [
-        "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772769230853-project_architecture.png",
         "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772769226856-system.png",
         "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772769198158-Device%20Viewer.PNG",
         "https://lkvcyipswxjt0gkn.public.blob.vercel-storage.com/portfolio/1772769202485-Monitor.PNG"
       ],
       "category": "main",
       "created_at": "2026-03-04T05:58:35.097Z",
-      "updated_at": "2026-03-06T03:56:32.589Z",
-      "sort_order": 1
+      "updated_at": "2026-12-10T14:36:45.266Z",
+      "sort_order": 1,
+      "video_url": null
     },
     {
       "id": 6,
@@ -81,7 +98,8 @@
       "category": "main",
       "created_at": "2026-12-10T14:03:54.645Z",
       "updated_at": "2026-12-10T14:03:54.645Z",
-      "sort_order": 2
+      "sort_order": 2,
+      "video_url": null
     },
     {
       "id": 4,
@@ -103,7 +121,8 @@
       "category": "main",
       "created_at": "2026-03-13T07:44:36.712Z",
       "updated_at": "2026-03-13T07:48:48.612Z",
-      "sort_order": 3
+      "sort_order": 3,
+      "video_url": null
     },
     {
       "id": 3,
@@ -126,7 +145,8 @@
       "category": "main",
       "created_at": "2026-03-06T04:03:27.499Z",
       "updated_at": "2026-03-06T04:09:28.581Z",
-      "sort_order": 4
+      "sort_order": 4,
+      "video_url": null
     }
   ],
   "experiences": [
